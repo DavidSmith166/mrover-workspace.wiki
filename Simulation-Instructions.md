@@ -2,7 +2,7 @@
    other one (T4).
 2. Run "sudo ./jarvis build onboard/filter" in T1, "sudo ./jarvis build simulators/filter" in T2, and "./jarvis build 
    lcm_bridge/server" in T3.
-3. IN ORDER, run "sudo ./jarvis exec lcm_bridge/server" in T3, "sudo ./jarvis exec onboard/filter" in T1, and "sudo ./jarvis 
+3. IN ORDER, run "./jarvis exec lcm_bridge/server" in T3, "sudo ./jarvis exec onboard/filter" in T1, and "sudo ./jarvis 
    exec simulators/filter" in T2.
 4. Once T2 finishes running and shows the continue option, run "python3 -m tools.plotter filterSim" in T4 to see the paths 
    generated.
