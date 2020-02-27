@@ -1,4 +1,4 @@
-Setup
+Setup (Note: no git in vagrant)
 1. `git clone https://github.com/umrover/mrover-workspace.git`
 2. `git remote add David https://github.com/DavidSmith166/mrover-workspace.git`
 3. `git checkout -b simulation_test`
@@ -6,6 +6,7 @@ Setup
 5. `git reset --hard david/SensorFusion_W19`
 
 Simulation
+1. vagrant ssh
 1. Open four terminals. CD to mrover-workspace on three of them (T1, T2, T3), and mrover-workspace/onboard/filter on the 
    other one (T4).
 2. Run "sudo ./jarvis build onboard/filter" in T1, "sudo ./jarvis build simulators/filter" in T2, and "./jarvis build 
