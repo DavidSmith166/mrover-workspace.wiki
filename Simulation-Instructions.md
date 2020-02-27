@@ -22,4 +22,5 @@ Simulation
 
 
 Troubleshooting
-`sudo ./jarvis implode`
+1. `sudo ./jarvis implode`
+2. `./jarvis`
