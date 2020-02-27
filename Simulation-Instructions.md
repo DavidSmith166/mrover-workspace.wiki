@@ -1,9 +1,9 @@
 Setup
 1. `git clone https://github.com/umrover/mrover-workspace.git`
 2. `git remote add David https://github.com/DavidSmith166/mrover-workspace.git`
-3. 'git checkout -b simulation_test'
-4. `git fetch David'
-5. 'git reset --hard david/SensorFusion_W19'
+3. `git checkout -b simulation_test`
+4. `git fetch David`
+5. `git reset --hard david/SensorFusion_W19`
 
 Simulation
 1. Open four terminals. CD to mrover-workspace on three of them (T1, T2, T3), and mrover-workspace/onboard/filter on the 
