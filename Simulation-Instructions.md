@@ -19,3 +19,7 @@ Simulation
    * a) Input 'y' into T2 in order to re-send the same simulation over LCM. This is particularly useful when tuning filter 
         parameters. Before continuing, make sure to clear logs and re-build onboard/filter in T1 with new parameters.
    * b) Input 'n' into T2 to finishing simulating. Ctrl+C out of T1 and T3.
+
+
+Troubleshooting
+`sudo ./jarvis implode`
